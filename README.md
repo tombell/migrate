@@ -4,13 +4,6 @@ Migrate is a database migration tool for PostgreSQL and SQLite.
 
 ## Installation
 
-To get the most up to date instal, you can install via the
-[Homewbrew](https://brew.sh) tap
-[tombell/formulae](https://github.com/tombell/homebrew-formulae).
-
-    brew tap tombell/formulae
-    brew install tombell/formulae/migrate
-
 To install the latest from source, you can use `go install`.
 
     go install github.com/tombell/migrate/cmd/migrate@latest
