@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/migrate.png" alt="Migrate" width="600">
+</p>
+
 # migrate
 
 Migrate is a database migration tool for PostgreSQL and SQLite.
